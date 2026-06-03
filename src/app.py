@@ -1,5 +1,5 @@
 from src.utils import db_connect
-engine = db_connect()
+# engine = db_connect()
 
 from flask import Flask, request, render_template
 from pickle import load
